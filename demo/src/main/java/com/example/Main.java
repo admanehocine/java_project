@@ -220,4 +220,39 @@ public class Main {
         return moy;
     }
 
+
+
+    //de verifier est la une liste est  impaire.
+    //boolean  mais  la condtion  (de un element  qui paire)
+    public static boolean veriferImpaire(ArrayList<Integer> list){
+        int i=0;
+    
+        while(i<list.size()){
+            if(list.get(i)%2==0){
+                return false;
+            }
+            i++;
+        }
+        return true;
+
+    }
+   
+    public static int doublenumber(int a, int b){
+        int c=a*b;
+        return c;
+    }
+   
+    //calculer  combien d'element (x) exist  dans kla list 
+    public static int getNumberElement(ArrayList<Examen> list,int note){
+        int i=0;
+        int compteur=0;
+        while(i<list.size()){
+            if(list.get(i).getNote()>=note){
+                compteur++;
+            }
+            i++;
+        }
+        return compteur;
+
+    }
 }
